@@ -1,0 +1,6 @@
+/img.png
+  Cache-Control: public, max-age=86400
+/README.md
+  Cache-Control: public, max-age=3600
+/CHANGELOG
+  Cache-Control: public, max-age=3600
